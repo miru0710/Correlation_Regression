@@ -25,5 +25,6 @@ If y represents the dependent variable and x the independent variable, this rela
 
 
 # Result
+<img width="840" height="684" alt="image" src="https://github.com/user-attachments/assets/cf7edf29-bb64-4038-839d-656e99289a67" />
 
 # Output 
