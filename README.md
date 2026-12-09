@@ -24,7 +24,8 @@ If y represents the dependent variable and x the independent variable, this rela
 ![image](https://github.com/ramjan1729/Correlation_Regression/assets/103921593/9eb48cbf-8ca3-4cd9-8440-ff45fd98333e)
 
 
-# Result
+# Output
 <img width="840" height="684" alt="image" src="https://github.com/user-attachments/assets/cf7edf29-bb64-4038-839d-656e99289a67" />
 
-# Output 
+# Result
+The correlation coefficient and linear regression line for the given dataset were successfully computed and analysed.
